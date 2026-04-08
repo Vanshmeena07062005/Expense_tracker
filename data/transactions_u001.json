@@ -1,0 +1,18 @@
+{
+    "27c7d39d-118d-47ac-ab94-a930d1b5efd7": {
+        "id": "27c7d39d-118d-47ac-ab94-a930d1b5efd7",
+        "type": "income",
+        "amount": 2000.0,
+        "category": "Bonus",
+        "date": "2026-04-08",
+        "description": "this is my bonus"
+    },
+    "a3d96647-9aaa-4f98-80c9-ee64ed9f047c": {
+        "id": "a3d96647-9aaa-4f98-80c9-ee64ed9f047c",
+        "type": "income",
+        "amount": 200.0,
+        "category": "Salary",
+        "date": "2026-04-08",
+        "description": "salary credited"
+    }
+}
